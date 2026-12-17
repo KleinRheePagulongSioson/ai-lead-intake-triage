@@ -1,0 +1,42 @@
+{
+  "type": "object",
+  "properties": {
+    "category": {
+      "type": "string",
+      "enum": [
+        "Inbox & calendar management",
+        "Customer support & answering",
+        "Research & data entry",
+        "Content & social media",
+        "Other",
+        "Spam / not a fit"
+      ]
+    },
+    "urgency": {
+      "type": "string",
+      "enum": ["High", "Medium", "Low"]
+    },
+    "budget_fit": {
+      "type": "string",
+      "enum": ["Within range", "Below range", "Above range", "Unclear"]
+    },
+    "needs_review": {
+      "type": "boolean"
+    },
+    "summary": {
+      "type": "string"
+    },
+    "suggested_reply": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "category",
+    "urgency",
+    "budget_fit",
+    "needs_review",
+    "summary",
+    "suggested_reply"
+  ],
+  "additionalProperties": false
+}
